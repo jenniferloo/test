@@ -1,0 +1,1 @@
+"""AI news alarm package."""

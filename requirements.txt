@@ -1,0 +1,2 @@
+# No required third-party dependencies.
+# Optional: openai (for LLM summaries), python-dotenv (if desired).
